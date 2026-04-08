@@ -1,0 +1,20 @@
+{
+  "data": {
+    "transcript": {
+      "id": "ASxwZxCstx",
+      "title": "Discovery Call - Acme Corp",
+      "date": "2026-04-08",
+      "duration": 2700,
+      "organizer_email": "jane.smith@company.com",
+      "meeting_attendees": [
+        { "displayName": "Jane Smith", "email": "jane.smith@company.com" },
+        { "displayName": "John Davis", "email": "jdavis@acme.com" }
+      ],
+      "summary": {
+        "overview": "Discovery call discussing platform modernization.",
+        "action_items": ["Schedule technical demo for April 15"],
+        "keywords": ["integration", "SAP", "budget"]
+      }
+    }
+  }
+}

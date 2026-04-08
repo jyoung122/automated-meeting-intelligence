@@ -1,0 +1,11 @@
+{
+  "jdavis@acme.com": {
+    "contact_id": "003xx000004TmE1",
+    "contact_name": "John Davis",
+    "account_id": "001xx000003Rw2b",
+    "account_name": "Acme Corp",
+    "opportunities": [
+      { "id": "006xx000005PqR2", "name": "Acme Platform Upgrade", "stage": "Qualification", "amount": 200000 }
+    ]
+  }
+}

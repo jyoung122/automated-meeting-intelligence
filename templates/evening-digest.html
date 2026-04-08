@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"></head>
+<body style="margin:0;padding:0;background:#f9f9fa;font-family:Arial,Helvetica,sans-serif;">
+<table width="100%" cellpadding="0" cellspacing="0" style="background:#f9f9fa;">
+<tr><td align="center" style="padding:20px 0;">
+<table width="600" cellpadding="0" cellspacing="0" style="background:#ffffff;border-radius:8px;overflow:hidden;">
+
+  <!-- HEADER -->
+  <tr><td style="background:#33503d;padding:24px 32px;">
+    <p style="margin:0;color:#ffffff;font-size:22px;font-weight:bold;">📊 Daily Sales Digest</p>
+    <p style="margin:4px 0 0;color:#66d9ef;font-size:14px;">{date_formatted} — {total_logged} meetings logged | {total_deals} deals touched</p>
+  </td></tr>
+
+  <!-- LEADERBOARD -->
+  <tr><td style="padding:24px 32px;">
+    <p style="margin:0 0 12px;font-size:16px;font-weight:bold;color:#333333;">🏆 Activity Leaderboard</p>
+    <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse;">
+      <tr style="background:#f9f9fa;">
+        <td style="font-size:12px;font-weight:bold;color:#666;padding:8px;border-bottom:1px solid #eee;">Rep</td>
+        <td style="font-size:12px;font-weight:bold;color:#666;padding:8px;border-bottom:1px solid #eee;">Logged</td>
+        <td style="font-size:12px;font-weight:bold;color:#666;padding:8px;border-bottom:1px solid #eee;">Pipeline</td>
+        <td style="font-size:12px;font-weight:bold;color:#666;padding:8px;border-bottom:1px solid #eee;">Top Activity</td>
+      </tr>
+      <!-- {leaderboard_rows} -->
+      <tr>
+        <td style="padding:8px;border-bottom:1px solid #eee;color:#333;">🟢 {rep_name}</td>
+        <td style="padding:8px;border-bottom:1px solid #eee;color:#333;">{logged}/{scheduled}</td>
+        <td style="padding:8px;border-bottom:1px solid #eee;color:#333;">${pipeline}</td>
+        <td style="padding:8px;border-bottom:1px solid #eee;color:#333;">{top_activity}</td>
+      </tr>
+      <!-- {end leaderboard_rows} -->
+    </table>
+  </td></tr>
+
+  <!-- GAP REPORT -->
+  <tr><td style="padding:0 32px 24px;">
+    <p style="margin:0 0 8px;font-size:16px;font-weight:bold;color:#333333;">📋 Pending Logs</p>
+    <!-- {gap_report_content} -->
+    <p style="margin:0;font-size:14px;color:#666;">{rep_name} — {gap_count} meetings may still be processing</p>
+  </td></tr>
+
+  <!-- HIGHLIGHTS -->
+  <tr><td style="padding:0 32px 24px;">
+    <p style="margin:0 0 8px;font-size:16px;font-weight:bold;color:#333333;">⭐ Highlights</p>
+    <!-- {highlights_content} -->
+    <p style="margin:4px 0;font-size:14px;color:#333;">• {highlight_text}</p>
+  </td></tr>
+
+  <!-- COLLABORATION -->
+  <tr><td style="padding:0 32px 24px;">
+    <p style="margin:0 0 8px;font-size:16px;font-weight:bold;color:#333333;">🤝 Collaboration Opportunities</p>
+    <!-- {collaboration_content} -->
+    <div style="background:#f0f7f4;border-left:3px solid #34a85a;padding:12px 16px;margin:8px 0;border-radius:0 4px 4px 0;">
+      <p style="margin:0;font-size:14px;font-weight:bold;color:#333;">{collab_reps} — {collab_account}</p>
+      <p style="margin:4px 0 0;font-size:13px;color:#555;">{collab_insight}</p>
+      <p style="margin:4px 0 0;font-size:13px;color:#34a85a;">→ {collab_action}</p>
+    </div>
+  </td></tr>
+
+  <!-- TOMORROW -->
+  <tr><td style="padding:0 32px 24px;">
+    <p style="margin:0 0 8px;font-size:16px;font-weight:bold;color:#333333;">📅 Tomorrow</p>
+    <p style="margin:0;font-size:14px;color:#333;">{tomorrow_summary}</p>
+  </td></tr>
+
+  <!-- FOOTER -->
+  <tr><td style="background:#f9f9fa;padding:16px 32px;border-top:1px solid #eee;">
+    <p style="margin:0;font-size:12px;color:#999;text-align:center;">Powered by AUTX — Oak Ridge Automation</p>
+  </td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>

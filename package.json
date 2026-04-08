@@ -1,0 +1,23 @@
+{
+  "name": "autx",
+  "version": "1.0.0",
+  "description": "Automated Meeting Intelligence Pipeline — Fireflies transcripts to SFDC Events via Claude",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "onboard": "node skills/onboarding/scripts/onboard-rep.js",
+    "morning-briefing": "node skills/morning-briefing/scripts/generate-briefings.js",
+    "process-transcripts": "node skills/transcript-processor/scripts/process-transcripts.js",
+    "process-transcripts:dry": "node skills/transcript-processor/scripts/process-transcripts.js --dry-run",
+    "evening-digest": "node skills/evening-digest/scripts/generate-digest.js",
+    "evening-digest:preview": "node skills/evening-digest/scripts/generate-digest.js --preview",
+    "refresh-schema": "node skills/sfdc-client/scripts/refresh-schema.js",
+    "refresh-token": "node skills/sfdc-client/scripts/refresh-token.js",
+    "validate-ff-key": "node skills/fireflies-client/scripts/validate-key.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

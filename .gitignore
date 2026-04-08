@@ -1,0 +1,31 @@
+# Credentials and runtime state — never commit these
+config/config.json
+config/sfdc_auth.json
+config/schema_cache.json
+config/ledger.json
+config/retry_queue.json
+
+# Keep the config directory but not its contents
+!config/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Node
+node_modules/
+package-lock.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local

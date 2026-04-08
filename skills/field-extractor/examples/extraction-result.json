@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "Subject": "Discovery Call - Acme Corp",
+    "Deal_Stage__c": "Qualification",
+    "Budget__c": 200000,
+    "Decision_Maker__c": "Raj Patel (CIO)",
+    "Next_Steps__c": "Technical demo focused on SAP integration - April 15",
+    "Pain_Points__c": "Legacy SAP integration concerns"
+  },
+  "confidence": {
+    "Subject": 0.98,
+    "Deal_Stage__c": 0.75,
+    "Budget__c": 0.92,
+    "Decision_Maker__c": 0.88,
+    "Next_Steps__c": 0.95,
+    "Pain_Points__c": 0.90
+  },
+  "notes": "Budget confidence high as explicit dollar amount stated. Deal stage kept at Qualification since no proposal was presented."
+}

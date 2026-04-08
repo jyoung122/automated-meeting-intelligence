@@ -1,0 +1,16 @@
+{
+  "name": "Event",
+  "fields": [
+    { "name": "Subject", "label": "Subject", "type": "string", "createable": true, "nillable": false, "length": 255, "picklistValues": [] },
+    { "name": "StartDateTime", "label": "Start", "type": "datetime", "createable": true, "nillable": false },
+    { "name": "EndDateTime", "label": "End", "type": "datetime", "createable": true, "nillable": true },
+    { "name": "Deal_Stage__c", "label": "Deal Stage", "type": "picklist", "createable": true, "nillable": true, "picklistValues": [
+      { "value": "Prospecting", "active": true },
+      { "value": "Qualification", "active": true },
+      { "value": "Proposal", "active": true },
+      { "value": "Negotiation", "active": true },
+      { "value": "Closed Won", "active": true },
+      { "value": "Closed Lost", "active": true }
+    ]}
+  ]
+}

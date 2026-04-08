@@ -1,0 +1,8 @@
+{
+  "input_reply": "Looks mostly good but timeline should be Q2 not Q3. Also Lisa is more of an influencer, not a champion.",
+  "corrections": {
+    "Timeline__c": "Q2 2026",
+    "Champion__c": "John Davis",
+    "Buying_Process__c": "Champion-led (John Davis), Influencer (Lisa Park), CIO final approval"
+  }
+}
