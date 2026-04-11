@@ -1,0 +1,55 @@
+{
+  "_comment": "Copy this file to dsip-config.json and fill in your values. dsip-config.json is gitignored.",
+  "pods": [
+    {
+      "pod_id": "pod-001",
+      "pod_name": "Pod Alpha",
+      "lead_email": "pod-lead@diamanti.com",
+      "active": true,
+      "members": [
+        {
+          "name": "Jane Smith",
+          "email": "jane.smith@diamanti.com",
+          "fireflies_api_key": "REPLACE_WITH_FIREFLIES_API_KEY",
+          "active": true
+        },
+        {
+          "name": "Tom Rivera",
+          "email": "tom.rivera@diamanti.com",
+          "fireflies_api_key": "REPLACE_WITH_FIREFLIES_API_KEY",
+          "active": true
+        }
+      ]
+    },
+    {
+      "pod_id": "pod-002",
+      "pod_name": "Pod Beta",
+      "lead_email": "pod-beta-lead@diamanti.com",
+      "active": true,
+      "members": [
+        {
+          "name": "Sarah Kim",
+          "email": "sarah.kim@diamanti.com",
+          "fireflies_api_key": "REPLACE_WITH_FIREFLIES_API_KEY",
+          "active": true
+        }
+      ]
+    }
+  ],
+  "system": {
+    "demo_target_monthly": 75,
+    "manager_email": "manager@diamanti.com",
+    "min_meeting_duration_sec": 120,
+    "skip_internal_only": true,
+    "poll_lookback_hours": 24,
+    "recommendation_day": "monday",
+    "recommendation_hour": 6,
+    "digest_hour": 7
+  },
+  "compass": {
+    "_comment": "Fill in once Jared provides Compass API details — see skills/compass-client/SKILL.md",
+    "platform": "TBD",
+    "api_url": "",
+    "api_key": ""
+  }
+}

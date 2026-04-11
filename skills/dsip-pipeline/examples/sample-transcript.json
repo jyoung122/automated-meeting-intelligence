@@ -1,0 +1,184 @@
+{
+  "id": "tt_diamanti_demo_001",
+  "title": "Fusion X Demo — Starburst Analytics",
+  "date": 1744646400000,
+  "duration": 2820,
+  "organizer_email": "jane.smith@diamanti.com",
+  "transcript_url": "https://app.fireflies.ai/view/tt_diamanti_demo_001",
+  "audio_url": null,
+  "meeting_attendees": [
+    { "displayName": "Jane Smith", "email": "jane.smith@diamanti.com", "name": "Jane Smith" },
+    { "displayName": "Marcus Lee", "email": "mlee@starburst.io", "name": "Marcus Lee" },
+    { "displayName": "Priya Nair", "email": "pnair@starburst.io", "name": "Priya Nair" },
+    { "displayName": "Tom Rivera", "email": "tom.rivera@diamanti.com", "name": "Tom Rivera" }
+  ],
+  "speakers": [
+    { "id": "spk_1", "name": "Jane Smith" },
+    { "id": "spk_2", "name": "Marcus Lee" },
+    { "id": "spk_3", "name": "Priya Nair" },
+    { "id": "spk_4", "name": "Tom Rivera" }
+  ],
+  "sentences": [
+    {
+      "index": 0,
+      "speaker_name": "Jane Smith",
+      "speaker_id": "spk_1",
+      "text": "Great, I think everyone's on. Today's agenda is a quick overview of Starburst's current Kubernetes setup, then we'll walk through the Fusion X demo, and close with next steps.",
+      "raw_text": "Great, I think everyone's on. Today's agenda is a quick overview of Starburst's current Kubernetes setup, then we'll walk through the Fusion X demo, and close with next steps.",
+      "start_time": 5,
+      "end_time": 18,
+      "ai_filters": { "task": false, "pricing": false, "metric": false, "question": false, "date_and_time": false, "sentiment": "positive" }
+    },
+    {
+      "index": 1,
+      "speaker_name": "Marcus Lee",
+      "speaker_id": "spk_2",
+      "text": "Thanks Jane. So we're running about 40 nodes on AWS EKS right now, mixed workloads — Trino for query execution, Spark for batch jobs. Storage is S3 but we're hitting IOPS ceilings on the large analytical queries.",
+      "raw_text": "Thanks Jane. So we're running about 40 nodes on AWS EKS right now, mixed workloads — Trino for query execution, Spark for batch jobs. Storage is S3 but we're hitting IOPS ceilings on the large analytical queries.",
+      "start_time": 20,
+      "end_time": 40,
+      "ai_filters": { "task": false, "pricing": false, "metric": true, "question": false, "date_and_time": false, "sentiment": "neutral" }
+    },
+    {
+      "index": 2,
+      "speaker_name": "Priya Nair",
+      "speaker_id": "spk_3",
+      "text": "And our queries are timing out during peak hours — we've had three production incidents in the last month because of it. Our SLA requires 99.9% uptime and we're missing it.",
+      "raw_text": "And our queries are timing out during peak hours — we've had three production incidents in the last month because of it. Our SLA requires 99.9% uptime and we're missing it.",
+      "start_time": 42,
+      "end_time": 58,
+      "ai_filters": { "task": false, "pricing": false, "metric": true, "question": false, "date_and_time": false, "sentiment": "negative" }
+    },
+    {
+      "index": 3,
+      "speaker_name": "Jane Smith",
+      "speaker_id": "spk_1",
+      "text": "That's exactly the problem Fusion X solves. Tom, want to take over the demo?",
+      "raw_text": "That's exactly the problem Fusion X solves. Tom, want to take over the demo?",
+      "start_time": 60,
+      "end_time": 65,
+      "ai_filters": { "task": false, "pricing": false, "metric": false, "question": true, "date_and_time": false, "sentiment": "neutral" }
+    },
+    {
+      "index": 4,
+      "speaker_name": "Tom Rivera",
+      "speaker_id": "spk_4",
+      "text": "Sure. So what we're showing here is Fusion X running your exact workload profile — 40 node cluster, Trino, Spark — but with Diamanti's persistent storage layer. Watch the IOPS counter.",
+      "raw_text": "Sure. So what we're showing here is Fusion X running your exact workload profile — 40 node cluster, Trino, Spark — but with Diamanti's persistent storage layer. Watch the IOPS counter.",
+      "start_time": 67,
+      "end_time": 82,
+      "ai_filters": { "task": false, "pricing": false, "metric": true, "question": false, "date_and_time": false, "sentiment": "positive" }
+    },
+    {
+      "index": 5,
+      "speaker_name": "Marcus Lee",
+      "speaker_id": "spk_2",
+      "text": "Okay that's significantly higher. What's the IOPS ceiling on the Enterprise tier?",
+      "raw_text": "Okay that's significantly higher. What's the IOPS ceiling on the Enterprise tier?",
+      "start_time": 90,
+      "end_time": 97,
+      "ai_filters": { "task": false, "pricing": false, "metric": true, "question": true, "date_and_time": false, "sentiment": "positive" }
+    },
+    {
+      "index": 6,
+      "speaker_name": "Tom Rivera",
+      "speaker_id": "spk_4",
+      "text": "It's 1.2 million IOPS per node, no ceiling — it scales horizontally. And it's all NVMe-backed so latency is sub-millisecond for your hot data tier.",
+      "raw_text": "It's 1.2 million IOPS per node, no ceiling — it scales horizontally. And it's all NVMe-backed so latency is sub-millisecond for your hot data tier.",
+      "start_time": 99,
+      "end_time": 113,
+      "ai_filters": { "task": false, "pricing": false, "metric": true, "question": false, "date_and_time": false, "sentiment": "positive" }
+    },
+    {
+      "index": 7,
+      "speaker_name": "Priya Nair",
+      "speaker_id": "spk_3",
+      "text": "What would it cost to run our current 40 node setup on Fusion X? We're at about 200k annually on AWS storage costs right now.",
+      "raw_text": "What would it cost to run our current 40 node setup on Fusion X? We're at about 200k annually on AWS storage costs right now.",
+      "start_time": 115,
+      "end_time": 128,
+      "ai_filters": { "task": false, "pricing": true, "metric": true, "question": true, "date_and_time": false, "sentiment": "neutral" }
+    },
+    {
+      "index": 8,
+      "speaker_name": "Jane Smith",
+      "speaker_id": "spk_1",
+      "text": "I'll get you a formal quote but for a 40 node deployment we're typically in the 180 to 220k range annually, and you get the performance uplift and the SLA guarantee. I'll send that over by end of week.",
+      "raw_text": "I'll get you a formal quote but for a 40 node deployment we're typically in the 180 to 220k range annually, and you get the performance uplift and the SLA guarantee. I'll send that over by end of week.",
+      "start_time": 130,
+      "end_time": 148,
+      "ai_filters": { "task": true, "pricing": true, "metric": false, "question": false, "date_and_time": true, "sentiment": "positive" }
+    },
+    {
+      "index": 9,
+      "speaker_name": "Marcus Lee",
+      "speaker_id": "spk_2",
+      "text": "That actually comes in under what we're spending and we get better performance. This is interesting. We'd need to bring in our VP of Infrastructure, David Chen, before any decision.",
+      "raw_text": "That actually comes in under what we're spending and we get better performance. This is interesting. We'd need to bring in our VP of Infrastructure, David Chen, before any decision.",
+      "start_time": 150,
+      "end_time": 165,
+      "ai_filters": { "task": false, "pricing": false, "metric": false, "question": false, "date_and_time": false, "sentiment": "positive" }
+    },
+    {
+      "index": 10,
+      "speaker_name": "Jane Smith",
+      "speaker_id": "spk_1",
+      "text": "Perfect. Can you get David on a call? I'm thinking we do a technical deep dive in the next two weeks — we can run Fusion X against your actual benchmarks.",
+      "raw_text": "Perfect. Can you get David on a call? I'm thinking we do a technical deep dive in the next two weeks — we can run Fusion X against your actual benchmarks.",
+      "start_time": 167,
+      "end_time": 180,
+      "ai_filters": { "task": true, "pricing": false, "metric": false, "question": true, "date_and_time": true, "sentiment": "positive" }
+    },
+    {
+      "index": 11,
+      "speaker_name": "Marcus Lee",
+      "speaker_id": "spk_2",
+      "text": "I'll reach out to David today. I think we can make that happen within the next week.",
+      "raw_text": "I'll reach out to David today. I think we can make that happen within the next week.",
+      "start_time": 182,
+      "end_time": 190,
+      "ai_filters": { "task": true, "pricing": false, "metric": false, "question": false, "date_and_time": true, "sentiment": "positive" }
+    },
+    {
+      "index": 12,
+      "speaker_name": "Jane Smith",
+      "speaker_id": "spk_1",
+      "text": "Great. So to recap: I'll send the formal quote by Friday, Marcus is going to connect us with David Chen for a technical deep dive next week. Tom, can you prep the benchmarking environment?",
+      "raw_text": "Great. So to recap: I'll send the formal quote by Friday, Marcus is going to connect us with David Chen for a technical deep dive next week. Tom, can you prep the benchmarking environment?",
+      "start_time": 192,
+      "end_time": 208,
+      "ai_filters": { "task": true, "pricing": false, "metric": false, "question": true, "date_and_time": true, "sentiment": "positive" }
+    },
+    {
+      "index": 13,
+      "speaker_name": "Tom Rivera",
+      "speaker_id": "spk_4",
+      "text": "Yes, I'll have the benchmark environment ready by Monday.",
+      "raw_text": "Yes, I'll have the benchmark environment ready by Monday.",
+      "start_time": 210,
+      "end_time": 215,
+      "ai_filters": { "task": true, "pricing": false, "metric": false, "question": false, "date_and_time": true, "sentiment": "positive" }
+    }
+  ],
+  "summary": {
+    "keywords": ["Fusion X", "Kubernetes", "IOPS", "NVMe", "Trino", "Spark", "EKS", "storage", "benchmarking", "SLA"],
+    "action_items": [
+      "Jane to send formal quote to Starburst by end of week",
+      "Marcus to connect Jane with VP of Infrastructure David Chen",
+      "Tom to prepare benchmarking environment by Monday",
+      "Schedule technical deep dive with David Chen within 2 weeks"
+    ],
+    "overview": "Jane Smith and Tom Rivera from Diamanti conducted a Fusion X demo for Starburst Analytics (Marcus Lee, Priya Nair). Starburst is running 40 nodes on AWS EKS with Trino and Spark, experiencing IOPS bottlenecks causing SLA breaches. The Fusion X demo showed significant IOPS improvement. Marcus indicated the pricing is competitive with their current AWS storage costs (~$200K/year). Next step is involving VP of Infrastructure David Chen in a technical deep dive.",
+    "topics_discussed": ["Kubernetes infrastructure", "IOPS performance", "storage benchmarking", "pricing", "technical evaluation process"],
+    "meeting_type": "demo"
+  },
+  "analytics": {
+    "sentiments": { "negative_pct": 5, "neutral_pct": 30, "positive_pct": 65 },
+    "speakers": [
+      { "speaker_id": "spk_1", "name": "Jane Smith", "duration": 95, "word_count": 280, "longest_monologue": 25, "questions": 3, "words_per_minute": 177 },
+      { "speaker_id": "spk_2", "name": "Marcus Lee", "duration": 75, "word_count": 210, "longest_monologue": 20, "questions": 2, "words_per_minute": 168 },
+      { "speaker_id": "spk_3", "name": "Priya Nair", "duration": 40, "word_count": 115, "longest_monologue": 18, "questions": 1, "words_per_minute": 173 },
+      { "speaker_id": "spk_4", "name": "Tom Rivera", "duration": 60, "word_count": 165, "longest_monologue": 17, "questions": 1, "words_per_minute": 165 }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_comment": "Expected output from Claude Code's extraction of sample-transcript.json. This shape is passed to update-state.js --op add-meeting.",
+  "transcript_id": "tt_diamanti_demo_001",
+  "pod_id": "pod-001",
+  "attendees": [
+    { "name": "Jane Smith", "role": "Account Executive", "company": "Diamanti" },
+    { "name": "Tom Rivera", "role": "Sales Engineer", "company": "Diamanti" },
+    { "name": "Marcus Lee", "role": "Infrastructure Lead", "company": "Starburst Analytics" },
+    { "name": "Priya Nair", "role": "Engineering Manager", "company": "Starburst Analytics" }
+  ],
+  "action_items": [
+    {
+      "description": "Send formal pricing quote for 40-node Fusion X deployment",
+      "owner": "Jane Smith",
+      "due_date": "2026-04-18"
+    },
+    {
+      "description": "Connect Diamanti team with VP of Infrastructure David Chen for technical deep dive",
+      "owner": "Marcus Lee",
+      "due_date": "2026-04-18"
+    },
+    {
+      "description": "Prepare benchmarking environment for Starburst technical evaluation",
+      "owner": "Tom Rivera",
+      "due_date": "2026-04-14"
+    },
+    {
+      "description": "Schedule technical deep dive meeting with David Chen",
+      "owner": "Jane Smith",
+      "due_date": "2026-04-25"
+    }
+  ],
+  "demo_status": "completed",
+  "had_agenda": true,
+  "had_recap": true,
+  "next_steps": [
+    {
+      "description": "Technical deep dive with VP of Infrastructure David Chen — run Fusion X against Starburst benchmarks",
+      "owner": "Jane Smith"
+    },
+    {
+      "description": "Evaluate formal quote against current AWS storage spend ($200K/year)",
+      "owner": "Marcus Lee"
+    }
+  ],
+  "key_accounts_mentioned": [
+    "Starburst Analytics"
+  ],
+  "open_items": [
+    {
+      "description": "Formal pricing quote pending delivery",
+      "owner": "Jane Smith",
+      "due_date": "2026-04-18"
+    },
+    {
+      "description": "David Chen intro — critical path for decision",
+      "owner": "Marcus Lee",
+      "due_date": "2026-04-18"
+    }
+  ]
+}

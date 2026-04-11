@@ -16,7 +16,12 @@
     "evening-digest:preview": "node skills/evening-digest/scripts/generate-digest.js --preview",
     "refresh-schema": "node skills/sfdc-client/scripts/refresh-schema.js",
     "refresh-token": "node skills/sfdc-client/scripts/refresh-token.js",
-    "validate-ff-key": "node skills/fireflies-client/scripts/validate-key.js"
+    "validate-ff-key": "node skills/fireflies-client/scripts/validate-key.js",
+    "dsip": "node skills/dsip-pipeline/scripts/run-pipeline.js",
+    "dsip:ingest": "node skills/dsip-pipeline/scripts/run-pipeline.js --phase ingest",
+    "dsip:track": "node skills/dsip-pipeline/scripts/run-pipeline.js --phase track",
+    "dsip:digest": "node skills/dsip-pipeline/scripts/run-pipeline.js --phase digest",
+    "dsip:test": "node skills/dsip-pipeline/scripts/run-pipeline.js --phase all --dry-run"
   },
   "dependencies": {},
   "devDependencies": {}
