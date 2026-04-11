@@ -5,8 +5,14 @@ config/schema_cache.json
 config/ledger.json
 config/retry_queue.json
 
+# DSIP runtime state — contains API keys and processing history
+config/dsip-config.json
+config/dsip-ledger.json
+config/dsip-state.json
+
 # Keep the config directory but not its contents
 !config/.gitkeep
+!config/dsip-config.example.json
 
 # Logs
 logs/
